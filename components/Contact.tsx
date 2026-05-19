@@ -16,8 +16,8 @@ export default function Contact({ email, emailAlt, phone, address, location, tel
     { label: "Email", value: email, key: "M", href: `mailto:${email}` },
     { label: "Email (alt)", value: emailAlt, key: "A", href: `mailto:${emailAlt}` },
     { label: "Phone", value: phone, key: "P", href: `tel:${phone.replace(/\s/g, "")}` },
-    { label: "GitHub", value: "github.com/yosef", key: "G", href: "https://github.com/yosef" },
-    { label: "LinkedIn", value: "linkedin.com/in/yosef-ashenafi", key: "L", href: "https://linkedin.com/in/yosef-ashenafi" },
+    { label: "GitHub", value: "github.com/YosefAshenafi", key: "G", href: "https://github.com/YosefAshenafi" },
+    { label: "LinkedIn", value: "linkedin.com/in/yosef-ashenafi-1a378684", key: "L", href: "https://www.linkedin.com/in/yosef-ashenafi-1a378684/" },
     { label: "Telegram", value: telegram, key: "T", href: `https://${telegram}` },
     { label: "Address", value: address, key: "@", href: `https://maps.google.com/?q=${encodeURIComponent(address)}` },
   ];
